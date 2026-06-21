@@ -1,0 +1,9 @@
+package Opgaver.Arrays2D.opgave3Teater;
+
+public class TheaterFloorApp {
+
+	public static void main(String[] args) {
+		TheaterFloor theater = new TheaterFloor();
+		// TODO
+	}
+}
